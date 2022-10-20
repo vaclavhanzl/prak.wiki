@@ -16,4 +16,10 @@ User clones the repository from GitHub, first getting **main** but immediately (
 ## How developer is expected to use branches
 Developer is expected to have **develop** checked out and have an acoustic model manually added to the working tree but NOT committed to git (so the acoustic model always shows as "Untracked" if you do ```git status```). The acoustic model is a file like ```acmodel/*.pth``` and you can obtain it (you guessed it, did not you?) by temporarily checking out the **v1** branch, copying the file somewhere aside, checking out **develop** and putting the file back where it was (but now untracked, meaning not being touched by git in any way).
 
+When developer starts to work on a new feature (or, more likely, after (s)he modified some files and realized that the modification is useful and should be finished as a feature), the developer does
+```
+git checkout -b sensible_featurebranch_name
+```
+and continues with usual work using ```git add``` and ```git commit``` and finally ```git push```. The push will fail (because the feature branch is not yet connected with the upstream repository) but git will propose you the right command which you can just paste to the terminal.
+
 
