@@ -42,6 +42,23 @@ You can get the whole URL from a green Code button (after you log in to GitHub).
 
 If you do not have a GitHub account, you need to make it of course and create and install ssh keys (that's the hassle you avoided long ago by just using the https URL to clone).
 
+## How to merge develop to main and v1
+Assuming you merged your own feature branch to develop, or merged a pull request to develop, tested it, pushed develop to GitHub, let somebody else to test it and all looks nice and shiny, it is time to give it to users! There is nearly mechanical process to do it:
+```
+git checkout develop
+git pull
+git checkout main
+git pull
+git merge develop
+git git push
+git checkout v1
+git pull
+git merge main
+git push
+```
+
+
+
 
 
 
