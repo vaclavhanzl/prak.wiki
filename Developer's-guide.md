@@ -1,4 +1,4 @@
-You are always free to fork the prak repository to your own GitHub account, do anything at will and propose pull requests the standard GitHub way.
+You are always free to fork the [prak repository](https://github.com/vaclavhanzl/prak) to your own GitHub account, do anything at will and propose pull requests the standard GitHub way.
 
 If you are so deeply involved that you have write access to the main prak repository, then it is you who has the privilege and responsibility to keep things in order. Here are few rules we try to keep:
 
@@ -20,7 +20,16 @@ When developer starts to work on a new feature (or, more likely, after (s)he mod
 ```
 git checkout -b sensible_featurebranch_name
 ```
-and continues with usual work using ```git add``` and ```git commit``` and finally ```git push```. The push will fail (because the feature branch is not yet connected with the upstream repository) but git will propose you the right command which you can just paste to the terminal.
+and continues with usual work using
+```
+git add FILE_I_CHANGED
+git commit -m "DESCRIBE WHAT CHANGED"
+```
+maybe repeatedly and finally when things look good
+```
+git push
+```
+The push will fail (because the feature branch is not yet connected with the upstream repository) but git will propose you the right command which you can just paste to the terminal.
 
 ## Why this mess with v1
 You are right, it is a mess and makes developer's life harder. But it is an easy hack to make life easier for the user, delivering her/him the acoustic model together with the code.
