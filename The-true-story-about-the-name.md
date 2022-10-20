@@ -7,4 +7,5 @@ And he removed the old rubber. And they had no good enough new rubber so things 
 
 More than 20 years later, the sling still lacks the rubber. The README says that some Czech phonetitians call similar tools "nastřelovač" as these tools position phones and their time stamps in a fast but rather unprecise manner and the Czech word "prak" means "sling", suggesting analogy of shooting phones on the time axis. While not entirely wrong, the more honest truth is that the prak repository is dad's attempt to fix the old injustice and deliver a toy his daughter will enjoy.
 
+![prak](https://user-images.githubusercontent.com/64649594/196923134-2f57038c-fcb0-4fd0-b6b4-521d112f53f0.jpg)
 
