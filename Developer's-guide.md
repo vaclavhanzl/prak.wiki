@@ -6,7 +6,7 @@ If you are so deeply involved that you have write access to the main prak reposi
 
 * The **v1** branch is current ugly construct we use to distribute the trained acoustic model together with code from **main**. NOTHING EVER should go to **v1** in other way then merge from **main**.
 
-* The **develop** branch is where the important progress happens. So far is still means commits from the main developer but we will transition to doing most work in feature branches and only merge these to develop once the feature looks complete. The code in **develop** should be bona fide better than **main** but still being tested.
+* The **develop** branch is where the important progress happens. So far is still means commits from the original developer but we will transition to doing most work in feature branches and only merge these to develop once the feature looks complete. The code in **develop** should be bona fide better than **main** but still being tested.
 
 * Any **feature branches** are temporary working branches (with sensible name you come up with) which eventually get merged to **develop**. To make the merge easy, it is good to also start any feature branch from develop. But if you happen to base your feature branch on **main** or even on **v1**, it still can be used, maybe with some git chery-picking and teeth clenching.
 
