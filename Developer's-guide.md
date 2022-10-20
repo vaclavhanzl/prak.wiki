@@ -29,7 +29,18 @@ Why not to just put the acoustic model to main and develop? Well, acoustic model
 
 Yes, it is a mess but good compromise for the moment. Should be replaced by something better later.
 
+## How to change from a mere user to developer
+You likely cloned the prak repository using ```https://``` version of the URL. You can see it using
+```
+git remote -v
+```
+To push, you need the ```git@``` version. You can certainly remove the prak directory and clone again but you likely made some code changes already. You can just change the URL in your existing repository:
+```
+git remote set-url origin git@github.com:YOURGITNAME/prak.git
+```
+You can get the whole URL from a green Code button (after you log in to GitHub).
 
+If you do not have a GitHub account, you need to make it of course and create and install ssh keys (that's the hassle you avoided long ago by just using the https URL to clone).
 
 
 
