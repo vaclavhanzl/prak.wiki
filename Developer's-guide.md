@@ -22,4 +22,15 @@ git checkout -b sensible_featurebranch_name
 ```
 and continues with usual work using ```git add``` and ```git commit``` and finally ```git push```. The push will fail (because the feature branch is not yet connected with the upstream repository) but git will propose you the right command which you can just paste to the terminal.
 
+## Why this mess with v1
+You are right, it is a mess and makes developer's life harder. But it is an easy hack to make life easier for the user, delivering her/him the acoustic model together with the code.
+
+Why not to just put the acoustic model to main and develop? Well, acoustic model is big. And we expect to have better replacements in the future. Whatever is checked in to git stays forever, including all the old versions of any file, even if you see just the most recent one. And it shows on ```git clone``` times if you accumulate too much of such garbage in your git repo. In the future, we can remove the **v1** branch to prevent this (and replace it by say v2) but we could not remove commits of the acoustic models from history of **main**.
+
+Yes, it is a mess but good compromise for the moment. Should be replaced by something better later.
+
+
+
+
+
 
