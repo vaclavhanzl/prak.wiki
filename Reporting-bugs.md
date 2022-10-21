@@ -1,4 +1,4 @@
-We certainly want to fix any bugs, just let us know! Description what happened certainly helps but you can easily help us even more to reproduce and fix bugs.
+We want to fix any bugs, just let us know! Description what happened is good but you can easily help us even more to reproduce and fix bugs.
 
 If praat fails running the 'system' command, problem is either in the installation or in the python part of prak. In either case, looking into the ```prak/tmp``` folder will reveal more. We need to know what is in the file ```prak/tmp/prak_invocation.log```. The file may contain python stacktrace, something like:
 ```
