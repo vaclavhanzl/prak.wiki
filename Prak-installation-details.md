@@ -1,5 +1,12 @@
 Prak [README](https://github.com/vaclavhanzl/prak) already has quite elaborated instructions. If you need to know more, here we go.
 
+## Prerequisities
+You need to install these prerequisities:
+* [python3](https://www.python.org/)
+* [PyTorch](https://pytorch.org/) with **torchaudio** (CPU version is enough, choose Conda or Pip)
+
+There are many ways to do it and the sites above document them very well. (README suggests mambaforge but there are many alternatives.)
+
 ## Verify that pytorch is available
 
 You can verify that packages are really available. With activated virtual environment, run python:
