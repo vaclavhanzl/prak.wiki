@@ -41,13 +41,24 @@ The secret kept from the general public is that you can in fact put both **mamba
        prak$ = "C:\prak"
        mambaforge$ = "C:\mambaforge"
 ```
-Feel free to chenge it for example to:
+Feel free to change it for example to:
 ```
        prak$ = "C:\Users\Ferda\prak"
        mambaforge$ = "C:\Users\Ferda\mambaforge"
 ```
+There is also location of the file with additional pronunciation rules (which you may add there), by default it is in the prak folder:
+```
+       exceptions$ = prak$ + "\exceptions.txt"
+```
+but you can put it elsewhere, just change the ```exceptions$``` variable.
 
-
+As you see, on Windows things are by default directly in the root of disk ```C:\```.
+For Mac and Linux this is different, default is your home folder:
+```
+       prak$ = "~/prak"
+       mambaforge$ = "~/mambaforge"
+```
+and you can reconfigure this as well if you wish.
 
 
 
