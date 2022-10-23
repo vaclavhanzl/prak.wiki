@@ -19,3 +19,13 @@ import torch
 import torchaudio
 ```
 If no errors appear, you won! Quit python with Ctrl+D (^D) and try **prak**.
+
+## Use v1, not main
+The main branch has all the code but NOT the trained acoustic model. We still search for a good and easy way to
+deliver it to you. Currently the model is added in the **v1** branch. So do not forget:
+```
+git checkout v1
+```
+(This trickery should avoid cumulation of old models in prak git repo. Branch can be deleted on github. Commit in main cannot.)
+
+
