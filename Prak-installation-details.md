@@ -9,7 +9,7 @@ There are many ways to do it and the sites above document them very well. (READM
 
 ## Verify that pytorch is available
 
-You can verify that packages are really available. With activated virtual environment, run python:
+You can verify that packages are really available. With activated virtual environment (e.g. in Miniforge Prompt on Windows, or after "mamba activate" on Mac), run python:
 ```
 python3
 ```
