@@ -28,4 +28,14 @@ git checkout v1
 ```
 (This trickery should avoid cumulation of old models in prak git repo. Branch can be deleted on github. Commit in main cannot.)
 
+## Download via git or zip?
+Certainly via git! The only reason for zip might be that you do not have git installed. With git, you get super easy updates using just:
+```
+git pull
+```
+If you initially downloaded zip, it still pays off to [install git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) and use it for all the future updates.
+
+
+
+
 
