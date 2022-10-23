@@ -2,7 +2,7 @@ Prak [README](https://github.com/vaclavhanzl/prak) already has quite elaborated 
 
 ## Verify that pytorch is available
 
-You can verify that packages are really available. Run python:
+You can verify that packages are really available. With activated virtual environment, run python:
 ```
 python3
 ```
