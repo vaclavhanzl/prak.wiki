@@ -12,9 +12,7 @@ If you are so deeply involved that you have write access to the main prak reposi
 User clones the repository from GitHub, getting **main** and using it ever since. Later the user can get new versions by a simple ```git pull```.
 
 ## How developer is expected to use branches
-Developer is expected to have **develop** checked out and have an acoustic model manually added to the working tree but NOT committed to git (so the acoustic model always shows as "Untracked" if you do ```git status```). The acoustic model is a file like ```acmodel/*.pth``` and you can obtain it (you guessed it, did not you?) by temporarily checking out the **v1** branch, copying the file somewhere aside, checking out **develop** and putting the file back where it was (but now untracked, meaning not being touched by git in any way).
-
-When developer starts to work on a new feature (or, more likely, after (s)he modified some files and realized that the modification is useful and should be finished as a feature), the developer does
+Developer is expected to have **develop**. When developer starts to work on a new feature (or, more likely, after (s)he modified some files and realized that the modification is useful and should be finished as a feature), the developer does
 ```
 git checkout -b sensible_featurebranch_name
 ```
