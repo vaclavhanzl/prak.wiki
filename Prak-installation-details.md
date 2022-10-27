@@ -36,7 +36,7 @@ git pull
 If you initially downloaded zip, it still pays off to [install git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git) and use it for all the future updates.
 
 ## Install at different location
-The secret kept from the general public is that you can in fact put both **mambaforge** and **prak** anywhere you want. Just update configuration paths in the beginning of [prak/prak_align_phrase.praat](https://github.com/vaclavhanzl/prak/blob/main/prak_align_phrase.praat). There is something like:
+The secret kept from the general public is that you can in fact put both **mambaforge** and **prak** anywhere you want. Just update configuration paths in the beginning of [prak/prak_align_phrase.praat](https://github.com/vaclavhanzl/prak/blob/main/prak_align_phrase.praat) (that's the script which you will add on the **Align by prak** button in **praat**, so you will have it open in praat script editor anyway). There is something like:
 ```
        prak$ = "C:\prak"
        mambaforge$ = "C:\mambaforge"
