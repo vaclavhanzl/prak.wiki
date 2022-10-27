@@ -9,7 +9,7 @@ If you are so deeply involved that you have write access to the main prak reposi
 * Any **feature branches** are temporary working branches (with sensible name you come up with) which eventually get merged to **develop**. To make the merge easy, it is good to also start any feature branch from develop. But if you happen to base your feature branch on **main** or even on **v1**, it still can be used, maybe with some git chery-picking and teeth clenching.
 
 ## How mere user is expected to use branches
-User clones the repository from GitHub, first getting **main** but immediately (according to install instructions) checking out **v1** and using it ever since. Later the user can get new versions from **v1** by a simple ```git pull```.
+User clones the repository from GitHub, getting **main** and using it ever since. Later the user can get new versions by a simple ```git pull```.
 
 ## How developer is expected to use branches
 Developer is expected to have **develop** checked out and have an acoustic model manually added to the working tree but NOT committed to git (so the acoustic model always shows as "Untracked" if you do ```git status```). The acoustic model is a file like ```acmodel/*.pth``` and you can obtain it (you guessed it, did not you?) by temporarily checking out the **v1** branch, copying the file somewhere aside, checking out **develop** and putting the file back where it was (but now untracked, meaning not being touched by git in any way).
