@@ -20,14 +20,6 @@ import torchaudio
 ```
 If no errors appear, you won! Quit python with Ctrl+D (^D) and try **prak**.
 
-## Use v1, not main
-The main branch has all the code but NOT the trained acoustic model. We still search for a good and easy way to
-deliver it to you. Currently the model is added in the **v1** branch. So do not forget:
-```
-git checkout v1
-```
-(This trickery should avoid cumulation of old models in prak git repo. Branch can be deleted on github. Commit in main cannot. I hate this solution and consider using [prak-models](https://github.com/vaclavhanzl/prak-models) submodule as an alternative. Yes, I hate exposing general public to git submodules, too. Just wanted to tell you what are the choices :) )
-
 ## Download via git or zip?
 Certainly via git! The only reason for zip might be that you do not have git installed. With git, you get super easy updates using just:
 ```
