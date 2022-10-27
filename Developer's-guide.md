@@ -6,7 +6,7 @@ If you are so deeply involved that you have write access to the main prak reposi
 
 * The **develop** branch is where the important progress happens. This used to mean commits from the original developer but now we transitioned to doing most work in feature branches and only merge these to develop once the feature looks complete. The code in **develop** should be bona fide better than **main** but still being tested.
 
-* Any **feature branches** are temporary working branches (with sensible name you come up with) which eventually get merged to **develop**. To make the merge easy, it is good to also start any feature branch from develop. But if you happen to base your feature branch on **main** or even on **v1**, it still can be used, maybe with some git chery-picking and teeth clenching.
+* Any **feature branches** are temporary working branches (with sensible name you come up with) which eventually get merged to **develop**. To make the merge easy, it is good to also start any feature branch from develop. But if you happen to base your feature branch on **main**, it still can be used.
 
 ## How mere user is expected to use branches
 User clones the repository from GitHub, getting **main** and using it ever since. Later the user can get new versions by a simple ```git pull```.
@@ -29,13 +29,6 @@ git push
 ```
 The push will fail (because the feature branch is not yet connected with the upstream repository) but git will propose you the right command which you can just paste to the terminal.
 
-## Why this mess with v1
-You are right, it is a mess and makes developer's life harder. But it is an easy hack to make life easier for the user, delivering her/him the acoustic model together with the code.
-
-Why not to just put the acoustic model to main and develop? Well, acoustic model is big. And we expect to have better replacements in the future. Whatever is checked in to git stays forever, including all the old versions of any file, even if you see just the most recent one. And it shows on ```git clone``` times if you accumulate too much of such garbage in your git repo. In the future, we can remove the **v1** branch to prevent this (and replace it by say v2) but we could not remove commits of the acoustic models from history of **main**.
-
-Yes, it is a mess but good compromise for the moment. Should be replaced by something better later.
-
 ## How to change from a mere user to developer
 You likely cloned the prak repository using ```https://``` version of the URL. You can see it using
 ```
@@ -49,7 +42,7 @@ You can get the whole URL from a green Code button (after you log in to GitHub).
 
 If you do not have a GitHub account, you need to make it of course and create and install ssh keys (that's the hassle you avoided long ago by just using the https URL to clone).
 
-## How to merge develop to main and v1
+## How to merge develop to main
 Assuming you merged your own feature branch to develop, or merged a pull request to develop, tested it, pushed develop to GitHub, let somebody else to test it and all looks nice and shiny, it is time to give it to users! There is nearly mechanical process to do it. You likely want to have quite separate clone in a different folder, just for this.
 ```
 git checkout develop
@@ -57,10 +50,6 @@ git pull # maybe somebody else also merged to develop recently
 git checkout main
 git pull # maybe somebody merged - or edited README.md online
 git merge develop
-git push
-git checkout v1
-git pull
-git merge main
 git push
 ```
 
