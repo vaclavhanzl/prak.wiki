@@ -1,6 +1,5 @@
-Acoustic model looks at point in speech and says which phone it is. If we have it, we can compute time alignment of phones and speech.
-
-Alignment of speech and phones allows us to collect example sounds of phones. Having enough examples, we can create the acoustic model.
+* Acoustic model looks at point in speech and says which phone it is. If we have it, we can compute time alignment of phones and speech.
+* Alignment of speech and phones allows us to collect example sounds of phones. Having enough examples, we can create the acoustic model.
 
 ... -> AM -> alignment -> AM -> alignment -> ...
 
