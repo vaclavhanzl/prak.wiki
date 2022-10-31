@@ -20,6 +20,8 @@ elektroinstalace elektro=instalace
 ```
 Here we suggested composition seam which is important here as it makes glottal stop possible (because the second part starts with vowel). With this rule in ```exceptions.txt```, Prak will properly generate two pronunciation variants, one with a glottal stop at seam and one without (and hopefully choose the right one based on audio).
 
+We would love to detect these seams automatically but automated approach we tried found much more nonsense proposals like "petr=olej" than real things. So we left this to humans for now.
+
 
 
 
