@@ -18,7 +18,7 @@ Unicode has two ways to represent letters with accents:
 
 As long as all the accented letters you need do exist in Unicode in a composed form (very likely), NFC is an obvious choice.
 
-NFD is not a total nonsense - it is like, say, driving on the left side. As long as everybody else on your island agrees, it works. But do not try it here. Decomposed characters can arise (you guessed it) on Windows, popping up for no particular reason. It you cut-n-paste text around, you can have NFD parts in otherwise fine NFC text and **it looks exactly the same and certainly leads to bugs**. When prak encounters NFD (in TextGrid or in exceptions.txt), in converts it to NFC and prints a lengthy and very fair warning.
+NFD is not a total nonsense - it is like, say, driving on the left side. As long as everybody else on your island agrees, it works. But do not try it here. Decomposed characters can arise (you guessed it) on Windows, popping up for no particular reason. It you cut-n-paste text around, you can have NFD parts in otherwise fine NFC text and **it looks exactly the same and certainly leads to bugs**. When prak encounters NFD (in TextGrid or in ```exceptions.txt```), in converts it to NFC and prints a lengthy and very fair warning.
 
 ## What is BOM (and CR and LF)
 BOM is an invisible character added by some Windows software at the beginning of file. Apart from breaking other software, BOM does not do much. Prak silently deletes BOM on input, not only at the beginning of file but at start of any line - just in case you contaminated your text by cut-n-paste of some first line got elsewhere.
