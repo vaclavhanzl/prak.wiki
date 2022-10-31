@@ -19,4 +19,12 @@ Czech-flavored IPA, as used in *Segmentální plán češtiny*, is certainly a s
 
 ![prongen terminal output](https://github.com/vaclavhanzl/prak/blob/main/prongen/doc/images/example_output.svg)
 
+There are few additional symbols used:
+* ```|``` is silence between words (of nonzero length, in acoustic match it would be 30ms or more)
+* ```_``` is tight connection of words (zero space)
+* ``` ``` (space) is two-alternatives choice, either ```|``` or ```_```
+* ```.``` is an empty string, used as one of the alternatives (using dot to make the alternative visible)
+* ```=``` is a seam inside a word
+
+While this Czech-flavored IPA is great for presentation (using Unicode characters instead of just ASCII helps), using multiple characters for one phone and especially using the slur (not always well supported in computers even today) makes it less desirable as encoding for internal processing in computers.
 
