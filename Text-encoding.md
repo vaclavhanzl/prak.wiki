@@ -20,6 +20,12 @@ As long as all the accented letters you need do exist in Unicode in a composed f
 
 NFD is not a total nonsense - it is like, say, driving on the left side. As long as everybody else on your island agrees, it works. But do not try it here. Decomposed characters can arise (you guessed it) on Windows, popping up for no particular reason. It you cut-n-paste text around, you can have NFD parts in otherwise fine NFC text and **it looks exactly the same and certainly leads to bugs**. When prak encounters NFD (in TextGrid or in exceptions.txt), in converts it to NFC and prints a lengthy and very fair warning.
 
+## What is BOM (and CR and LF)
+BOM is an invisible character added by some Windows software at the beginning of file. Apart from breaking other software, BOM does not do much. Prak silently deletes any BOM on input, not only at the beginning of file but at start of any line - just in case you contaminated your text by cut-n-paste of some first line got elsewhere.
+
+CR and LF are "carriage return" (go to beginning of line) and "line feed" (go to next line). It made sense on mechanical typewriters. Does not make so much sense in computer files today. Sane systems us just LF as end of line. (You know or guessed by now where you can encounter CR+LF, right?) Prak works with both just LF and CR+LF as end of line. In fact, for TextGrid, it takes some effort to smuggle such characters into string. For ```exceptions.txt```, you can safely edit it with software which saves with CR+LF and it will work.
+
+
 
 
 
