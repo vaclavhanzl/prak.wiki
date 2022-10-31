@@ -33,6 +33,8 @@ It is used internally in pronunciation generator. You will not encounter it unle
 * one phone is represented by exactly one character
 * characters are selected from normal letters used to write Czech (no IPA symbols used)
 
+You can see this encoding [here in the source code](https://github.com/vaclavhanzl/prak/blob/main/prongen/prak_prongen.py#L479), together with the corresponding Czech-flavored IPA symbols.
+
 
 
 
