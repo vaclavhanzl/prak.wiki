@@ -21,10 +21,7 @@ elektroinstalace elektro=instalace
 Here we suggested composition seam which is important here as it makes glottal stop possible (because the second part starts with vowel). With this rule in ```exceptions.txt```, Prak will properly generate two pronunciation variants, one with a glottal stop at seam and one without (and hopefully choose the right one based on audio).
 
 We would love to detect these seams automatically but automated approach we tried found much more nonsense proposals like "petr=olej" than real things. So we left this to humans for now.
-
 But one area where we succeeded to automate things are (semi)foreign words with "ditini". Prak contains a table with autolearned rules and gets about 98% of these words right.
-
 You can also look at [prak/prongen/README](https://github.com/vaclavhanzl/prak/tree/main/prongen) for additional details.
 
-
-
+You can use any text editor to add your rules to ```exceptions.txt```, even the Praat's script editor can be used (but do not run it as a Praat script :-) ). Just remember to [save the file as utf-8 NFC](https://github.com/vaclavhanzl/prak/wiki/Text-encoding).
