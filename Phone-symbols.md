@@ -26,5 +26,5 @@ There are few additional symbols used:
 * ```.``` is an empty string, used as one of the alternatives (using dot to make the alternative visible)
 * ```=``` is a seam inside a word
 
-While this Czech-flavored IPA is great for presentation (using Unicode characters instead of just ASCII helps), using multiple characters for one phone and especially using the slur (not always well supported in computers even today) makes it less desirable as encoding for internal processing in computers.
+While this Czech-flavored IPA is great for presentation (using Unicode characters instead of just ASCII helps), using multiple characters for one phone and especially using the slur (e.g. ```o͡u```, not always well supported in computers even today) makes it less desirable as encoding for internal processing in computers.
 
