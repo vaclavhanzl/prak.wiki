@@ -22,6 +22,8 @@ Here we suggested composition seam which is important here as it makes glottal s
 
 We would love to detect these seams automatically but automated approach we tried found much more nonsense proposals like "petr=olej" than real things. So we left this to humans for now.
 
+But one area where we succeeded to automate things are (semi)foreign words with "ditini". Prak contains a table with autolearned rules and gets about 98% of these words right.
+
 
 
 
