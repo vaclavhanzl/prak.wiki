@@ -25,7 +25,8 @@ BOM is an invisible character added by some Windows software at the beginning of
 
 CR and LF are "carriage return" (go to beginning of line) and "line feed" (go to next line). It made sense on mechanical typewriters. Does not make so much sense in computer files today. Sane systems us just LF as end of line. (You know or guessed by now where you can encounter CR+LF, right?) Prak works with both just LF and CR+LF as end of line. In fact, for TextGrid, it takes some effort to smuggle such characters into string. For ```exceptions.txt```, you can safely edit it with software which saves with CR+LF and it will work.
 
-
+## Phone enconding
+Unicode has IPA characters but there is much more to consider, see [Phone symbols](Phone-symbols).
 
 
 
