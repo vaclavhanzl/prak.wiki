@@ -3,3 +3,8 @@ In a nutshell:
 * If prak encounters NFD at the input, it prints warning and converts text to NFC.
 * Prak also deletes any BOM found at the start of any line.
 * Prak works with any combination of CR and LF.
+
+## What is Unicode and utf-8
+Unicode is a character set of all characters of the world. Computers manage it quite well today so there is no reason to use one-country-only character sets anymore (like Latin-2).
+
+Encoding utf-8 is a clever way to encode Unicode in such a way that old good ASCII characters remain encoded exactly the same as they were 50 years ago. That's called backward compatibility. Any sane engineer will choose utf-8.
