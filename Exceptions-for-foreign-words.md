@@ -24,6 +24,7 @@ We would love to detect these seams automatically but automated approach we trie
 
 But one area where we succeeded to automate things are (semi)foreign words with "ditini". Prak contains a table with autolearned rules and gets about 98% of these words right.
 
+You can also look at [prak/prongen/README](https://github.com/vaclavhanzl/prak/tree/main/prongen) for additional details.
 
 
 
