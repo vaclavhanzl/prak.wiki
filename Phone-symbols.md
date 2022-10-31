@@ -36,8 +36,11 @@ It is used internally in pronunciation generator. You will not encounter it unle
 You can see this encoding [here in the source code](https://github.com/vaclavhanzl/prak/blob/main/prongen/prak_prongen.py#L479), together with the corresponding Czech-flavored IPA symbols.
 
 ## Slyš jak piš
-This is of course not exactly a phone encoding (as are the other three options above) as it cannot be used to write an arbitrary sequence of phones, you can just suggest the right sequence by non-standard orthography (very simplified one, like very small child would use it). Czech language has very regular pronunciation
+This is of course not exactly a phone encoding (as are the other three options above) as it cannot be used to write an arbitrary sequence of phones, you can just suggest the right sequence by non-standard orthography (very simplified one, like very small child would use it). 
+It is the same system as sometimes used for English, like *Arkansas is pronounced ar-kuhn-saw* and *pronunciation is pronounced pro-nun-see-ay-shon*,
+but the Czech language has very regular pronunciation so this "newspaper respelling" is much easier to do. (Well, 1500 lines of python code in Prak part covering the basics of the Czech "regular" pronunciation make this claim a bit questionable...)
 
+This system is used in [```exceptions.txt```](https://github.com/vaclavhanzl/prak/blob/main/exceptions.txt).
 
 
 
