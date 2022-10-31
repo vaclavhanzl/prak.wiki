@@ -35,6 +35,8 @@ It is used internally in pronunciation generator. You will not encounter it unle
 
 You can see this encoding [here in the source code](https://github.com/vaclavhanzl/prak/blob/main/prongen/prak_prongen.py#L479), together with the corresponding Czech-flavored IPA symbols.
 
+## Slyš jak piš
+This is of course not exactly a phone encoding (as are the other three options above) as it cannot be used to write an arbitrary sequence of phones, you can just suggest the right sequence by non-standard orthography (very simplified one, like very small child would use it). Czech language has very regular pronunciation
 
 
 
