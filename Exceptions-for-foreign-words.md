@@ -18,7 +18,7 @@ and so on. Another domain where you help is needed are some composed words. For 
 ```
 elektroinstalace elektro=instalace
 ```
-Here we suggested composition seam which is important here as it makes glottal stop possible (because the second part starts with vowel). With this rule in ```exceptions.txt```, Prak will properly generate two pronunciation variants, one with a glottal stop at seam and one without.
+Here we suggested composition seam which is important here as it makes glottal stop possible (because the second part starts with vowel). With this rule in ```exceptions.txt```, Prak will properly generate two pronunciation variants, one with a glottal stop at seam and one without (and hopefully choose the right one based on audio).
 
 
 
