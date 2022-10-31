@@ -28,3 +28,13 @@ There are few additional symbols used:
 
 While this Czech-flavored IPA is great for presentation (using Unicode characters instead of just ASCII helps), using multiple characters for one phone and especially using the slur (e.g. ```o͡u```, not always well supported in computers even today) makes it less desirable as encoding for internal processing in computers.
 
+## FEE CTU phone encoding
+It is used internally in pronunciation generator. You will not encounter it unless you dig in the source code (or specify the ```-c``` option to ```prak_prongen.py```). It was designed to make life easier for a programmer:
+* one phone is represented by exactly one character
+* characters are selected from normal letters used to write Czech (no IPA symbols used)
+
+
+
+
+
+
