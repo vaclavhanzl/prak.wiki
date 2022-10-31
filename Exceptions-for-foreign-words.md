@@ -9,7 +9,17 @@ to something else, like
 exceptions$ = "C:\Users\Ferda\Ferduv_slovnik_vyjimek.txt"
 ```
 
-In the ```exceptions.txt``` file (or other file you configured), you can use simple rules for foreign words.
+In the ```exceptions.txt``` file (or other file you configured), you can use simple rules for foreign words. For example:
+```
+python pajtn
+praat prát
+```
+and so on. Another domain where you help is needed are some composed words. For example:
+```
+elektroinstalace elektro=instalace
+```
+Here we suggested composition seam which is important here as it makes glottal stop possible (because the second part starts with vowel). With this rule in ```exceptions.txt```, Prak will properly generate two pronunciation variants, one with a glottal stop at seam and one without.
+
 
 
 
