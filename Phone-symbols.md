@@ -12,7 +12,7 @@ Creating Czech SAMPA was a requirement of the [Czech SpeechDat(E) Database](http
 * ASCII, likewise, was created as a standard mostly for English
 * Combining these two things is already bad enough but in the original SAMPA design it was unfortunately complemented by utmost disregard of usual use of characters in programming languages (especially backslash).
 
-So bear with us. Should something better emerge as a standard, prak can be easily modified to use it in TextGrids.
+So we have "děd" transcribed as ```J\et``` and maybe, in some programming language, have to write ```J\\et```. Bear with us. Should something better emerge as a standard, prak can be easily modified to use it in TextGrids.
 
 ## Czech-flavored IPA
 Czech-flavored IPA, as used in *Segmentální plán češtiny*, is certainly a successful effort to balance IPA international advantage and Czech practical usability. Prak uses it in terminal output of ```prak_prongen.py```.
