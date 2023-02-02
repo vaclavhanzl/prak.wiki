@@ -1,0 +1,2 @@
+### Praat's own aligner
+When you edit sound with textgrid and select interval with text in tier xxx, menu item Interval / Align interval (or Ctrl-D) will create word and phone alignments in tiers xxx/word and xxx/phon.
