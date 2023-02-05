@@ -14,3 +14,11 @@ Training uses Pytorch which you likely already installed with Prak (if not, foll
 ```
 mamba install pandas jupyter
 ```
+
+Training is done using a Jupyter notebook. Run Jupyter server:
+```
+jupyter-notebook
+```
+It will automatically open a page in your browser (if not, follow instructions in the terminal). Find file `prak/acmodel/NN_Train_Align.ipynb` and click on it. Then you can execute each cell by `Shift-Enter`.
+
+
