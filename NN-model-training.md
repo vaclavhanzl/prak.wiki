@@ -6,4 +6,4 @@ The main training tool is a Jupyter notebook [`NN_Train_Align.ipynb`](https://gi
 The notebook is self-documenting, you can first just look at it to get an idea what is going on.
 If you understand Czech (or feel adventurous), look also at [these slides](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/vaclavhanzl/presentations/main/prak/Prak.pdf) (from slide 42).
 
-You need training data - recordings with transcripts (like one sentence per file). Transcript is a plain text, no time alignment of words of phones is needed, it will be deduced by the training process itself. Good source of free data for many languages is [CommonVoice](https://commonvoice.mozilla.org/en/datasets).
+You need training data - recordings with transcripts (like one sentence per audio file). Transcript is a plain text, no time alignment of words of phones is needed, it will be deduced by the training process itself. Good source of free data for many languages is [CommonVoice](https://commonvoice.mozilla.org/en/datasets).
