@@ -21,4 +21,5 @@ jupyter-notebook
 ```
 It will automatically open a page in your browser (if not, follow instructions in the terminal). Find file `prak/acmodel/NN_Train_Align.ipynb` and click on it. Then you can execute each cell by `Shift-Enter`.
 
+You need to change at least the path configuration pointing to folder where you prepared the CV data (at the moment you have to manually convert mp3s to wavs and also prepare a .tsv file according to description in the notebook).
 
