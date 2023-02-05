@@ -8,7 +8,7 @@ If you understand Czech (or feel adventurous), look also at [these slides](https
 
 You need training data - recordings with transcripts (like one sentence per audio file). Transcript is a plain text, no time alignment of words of phones is needed, it will be deduced by the training process itself. Good source of free data for many languages is [CommonVoice](https://commonvoice.mozilla.org/en/datasets).
 
-You can use GPU with CUDA support to train faster but training works even without it. On new Apple hardware with M1 or M2 ARM chips, you might be able to speed things up using CUDA support for it.
+You can use GPU (those big ones used by gamers) with CUDA support to train faster but training works even without it. On new Apple hardware with M1 or M2 ARM chips, you might be able to speed things up using CUDA support for it.
 
 Training uses Pytorch which you likely already installed with Prak (if not, follow the [README](/vaclavhanzl/prak/blob/main/README.md) installation instructions for your platform). Then add few more packages:
 ```
