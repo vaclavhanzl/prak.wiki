@@ -21,5 +21,6 @@ jupyter-notebook
 ```
 It will automatically open a page in your browser (if not, follow instructions in the terminal). Find file `prak/acmodel/NN_Train_Align.ipynb` and click on it. Then you can execute each cell by `Shift-Enter`.
 
-You need to change at least the path configuration pointing to folder where you prepared the CV data (at the moment you have to manually convert mp3s to wavs and also prepare a .tsv file according to description in the notebook).
+You need to change at least the path configuration pointing to folder where you prepared the CV data (at the moment you have to manually convert mp3s to wavs and also prepare a .tsv file according to description in the notebook). Unless you train models for Czech, you also need to edit python source code and replace the Czech pronunciation generator with something else (e.g. use pronunciation lexicon or some form of G2P for your language) and replace the list of phones.
+
 
