@@ -35,4 +35,11 @@ Whatever you like, of course. Here are some hints:
 * Train other language than Czech. This currently requires rather strong determination to meddle with the python source code.
 * Train multi-language model, sharing (hopefully the bigger) part of coefficients between languages. This might be another option for inclusion in Praat itself, limiting the otherwise prohibitive multitude of models.
 
+## Share with others
+If you create something useful (code, models) and can share it, do so! Please see [Developer's guide](/vaclavhanzl/prak/wiki/Developer's-guide) for some related technicalities.
+
+If you create useful models, please think twice where to put them. We generally try to avoid saving experimental models in long-lived branches (main, develop) of the Prak repository as the data burden then stays with us forever, even if you delete or replace them in later commits. This increases repository clone times and adding and deleting many models would make things unbearable.
+
+There is another repository [prak-models](https://github.com/vaclavhanzl/prak-models) which can be used as a submodule. If history in this repository ever becomes too large, we can make a whole new repository like prak-models-2.
+
 
