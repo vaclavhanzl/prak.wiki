@@ -23,4 +23,10 @@ It will automatically open a page in your browser (if not, follow instructions i
 
 You need to change at least the path configuration pointing to folder where you prepared the CV data (at the moment you have to manually convert mp3s to wavs and also prepare a .tsv file according to description in the notebook). Unless you train models for Czech, you also need to edit python source code and replace the Czech pronunciation generator with something else (e.g. use pronunciation lexicon or some form of G2P for your language) and replace the list of phones.
 
+## What models to train
+Whatever you like, of course. Here are some hints:
+* Repeat training of the current Prak production model to verify your training process.
+* Train Czech model with the latest version of CommonVoice. Might slightly improve performance.
+* Train Czech model with additional training data. See slide 60 [here](https://docs.google.com/viewer?url=https://raw.githubusercontent.com/vaclavhanzl/presentations/main/prak/Prak.pdf) for other available free Czech corpora. If you happen to have commercial corpora like SpeechDat or SpeeCon, these would likely work great.
+* Train many-languages IPA phoneset on a mix of CV languages. You could use a G2P embedded in Praat. This is an interesting option which might produce a useful way to improve Praat's own alignment in a very backward-compatible way, getting more precision and adding just one NN model to Praat's distribution (and few C++ procedures).
 
