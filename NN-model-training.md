@@ -32,5 +32,6 @@ Whatever you like, of course. Here are some hints:
 * Train model as character-based instead of phone-based. You would not get phone alignment but only a word level alignment (well, even sub-word) but you would not have to mess with a G2P for the language you want. You could just hack the current Czech G2P to simply return letters of a word as its pronunciation. It is of course questionable whether the current overly simplistic NN model would still work when misused this way but my guess is it would.
 * Use other modern structure for a NN AM. We used the most simplistic approach which still worked, leaving many modern shiny options for you.
 * Train other language than Czech. This currently requires rather strong determination to meddle with the python source code.
+* Train multi-language model, sharing (hopefully the bigger) part of coefficients between languages. This might be another option for inclusion in Praat itself, limiting the otherwise prohibitive multitude of models.
 
 
