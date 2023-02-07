@@ -9,4 +9,8 @@ This is a HTK-based aligner which was in common use for Czech before Prak.
 ## Character based aligners
 Using graphemes instead of phones (or phonemes) has and obvious advantage: G2P (grapheme to phoneme) conversion is not needed. And obvious disadvantage: You do not get phone alignment, just a word or sub-word one. For the basic orientation in a recording this may be enough. For a phonetic research it is not. While the traditional speech recognition tools like HTK and Kaldi worked with phones and thereby provided the phone alignment as a side effect, the modern tools like wav2vec or Whisper omit the phone level altogether.
 
+### Wav2vec2 based alignment
+On Pytorch website, there is a tutorial
+[Forced Alignment with Wav2Vec2](https://pytorch.org/audio/main/tutorials/forced_alignment_tutorial.html#forced-alignment-with-wav2vec2)
+which describes in detail how to do a character-based alignment with wav2vec2 ASR.
 
