@@ -6,7 +6,7 @@ The method used is quite interesting. As you can see in Praat's source code, men
 ### Prague Aligner
 This is a HTK-based aligner which was in common use for Czech before Prak.
 
-## Character based aligners
+# Character based aligners
 Using graphemes instead of phones (or phonemes) has and obvious advantage: G2P (grapheme to phoneme) conversion is not needed. And obvious disadvantage: You do not get phone alignment, just a word or sub-word one. For the basic orientation in a recording this may be enough. For a phonetic research it is not. While the traditional speech recognition tools like HTK and Kaldi worked with phones and thereby provided the phone alignment as a side effect, the modern tools like wav2vec or Whisper omit the phone level altogether.
 
 ### Wav2vec2 based alignment
