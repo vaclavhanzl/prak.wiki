@@ -16,6 +16,7 @@ mamba install montreal-forced-aligner
 ```
 It will automatically install Kaldi as a dependency (you do not have to compile Kaldi yourself). You will also need to download models from the [repository](https://github.com/MontrealCorpusTools/mfa-models), e.g.:
 ```
+mfa model download dictionary czech_mfa
 mfa model download g2p czech_mfa
 mfa models download acoustic czech_mfa
 ```
