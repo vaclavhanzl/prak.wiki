@@ -8,7 +8,7 @@ This is a HTK-based aligner which was in common use for Czech before Prak.
 
 ### Montreal Forced Aligner
 [Montreal Forced Aligner](https://montreal-forced-aligner.readthedocs.io/en/latest/index.html) (MFA)
-is based on Kaldi. If you already installed Prak, you can get MFA this way:
+is based on Kaldi. If you already [installed Prak](/vaclavhanzl/prak/wiki/Prak-installation-details), you can get MFA this way:
 ```
 mamba create -n montreal
 mamba activate montreal
