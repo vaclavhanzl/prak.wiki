@@ -14,7 +14,11 @@ mamba create -n montreal
 mamba activate montreal
 mamba install montreal-forced-aligner
 ```
-It will automatically install Kaldi as a dependency (you do not have to compile Kaldi yourself).
+It will automatically install Kaldi as a dependency (you do not have to compile Kaldi yourself). You will also need to download models from the [repository](https://github.com/MontrealCorpusTools/mfa-models), e.g.:
+```
+mfa model download g2p czech_mfa
+mfa models download acoustic czech_mfa
+```
 
 # Character based aligners
 Using graphemes instead of phones (or phonemes) has and obvious advantage: G2P (grapheme to phoneme) conversion is not needed. And obvious disadvantage: You do not get phone alignment, just a word or sub-word one. For the basic orientation in a recording this may be enough. For a phonetic research it is not. While the traditional speech recognition tools like HTK and Kaldi worked with phones and thereby provided the phone alignment as a side effect, the modern tools like wav2vec or Whisper omit the phone level altogether.
