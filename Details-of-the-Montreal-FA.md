@@ -16,4 +16,13 @@ mfa models download acoustic czech_mfa
 
 However following more instructions just leads to crashes and complaints about incompatibility between models and MFA version. For sure one could make it work finally but we gave up. We instead examined the downloaded models themselves and concluded that phone set design would also need more attention to make MFA useful in Czech phonetics.
 
+### The 'cv' models
+These are trained on CommonVoice, like Prak is. The phone set (and pronunciation dictionary) however has numerous issues:
+* authors invented new Czech diphthongs [auː] and [ɛuː]. These are most often seen at word composition seams, like "neúplná" [n ɛuː p l n aː]. Given that such "diphthongs" are best pronounced with a glottal stop, we dare to disagree.
 
+
+
+
+
+
+### The 'mfa' models
