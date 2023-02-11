@@ -19,9 +19,10 @@ However following more instructions just leads to crashes and complaints about i
 ### The 'cv' models
 These are trained on CommonVoice, like Prak is. The phone set (and pronunciation dictionary) however has numerous issues:
 * authors invented new Czech diphthongs [auː] and [ɛuː]. These are most often seen at word composition seams, like "neúplná" [n ɛuː p l n aː]. Given that such "diphthongs" are best pronounced with a glottal stop in the middle, we dare to disagree.
-* phones for voiced variants of "c" and "č" are missing alltogether
-
-
+* phones for voiced variants of "c" and "č" are missing altogether
+* does not distinguish voiced and voiceless "ř"
+* does not consider voiced allophone [ɣ]
+* does not detect glottal stop [ʔ]
 
 
 
