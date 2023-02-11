@@ -1,4 +1,4 @@
-While we did not find MFA suitable for a casual use by students, we agree that this project is certainly worth attention. Here is what we learned about it.
+While we did not find MFA suitable for a casual use by Czech students, we agree that this project is certainly worth attention. Here is what we learned about it.
 
 [Montreal Forced Aligner](https://montreal-forced-aligner.readthedocs.io/en/latest/index.html) (MFA)
 is based on Kaldi. If you already [installed Prak](/vaclavhanzl/prak/wiki/Prak-installation-details), you can get MFA this way:
@@ -13,3 +13,7 @@ mfa model download dictionary czech_mfa
 mfa model download g2p czech_mfa
 mfa models download acoustic czech_mfa
 ```
+
+However following more instructions just leads to crashes and complaints about incompatibility between models and MFA version. For sure one could make it work finally but we gave up. We instead examined the downloaded models themselves and concluded that phone set design would also need more attention to make MFA useful in Czech phonetics.
+
+
