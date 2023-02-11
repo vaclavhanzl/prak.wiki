@@ -24,6 +24,8 @@ These are trained on CommonVoice, like Prak is. The phone set (and pronunciation
 * does not consider voiced allophone [ɣ]
 * does not detect glottal stop [ʔ]
 
-
-
 ### The 'mfa' models
+These look much more serious than the 'cv' ones. The 'mfa' acoustic model training uses more data, including data available for a (rather big) fee. 
+
+
+
