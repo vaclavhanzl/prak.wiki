@@ -8,18 +8,9 @@ This is a HTK-based aligner which was in common use for Czech before Prak.
 
 ### Montreal Forced Aligner
 [Montreal Forced Aligner](https://montreal-forced-aligner.readthedocs.io/en/latest/index.html) (MFA)
-is based on Kaldi. If you already [installed Prak](/vaclavhanzl/prak/wiki/Prak-installation-details), you can get MFA this way:
-```
-mamba create -n montreal
-mamba activate montreal
-mamba install montreal-forced-aligner
-```
-It will automatically install Kaldi as a dependency (you do not have to compile Kaldi yourself). You will also need to download models from the [repository](https://github.com/MontrealCorpusTools/mfa-models), e.g.:
-```
-mfa model download dictionary czech_mfa
-mfa model download g2p czech_mfa
-mfa models download acoustic czech_mfa
-```
+is a huge project based on Kaldi. We tried to follow instructions and install MFA and download pre-trained models and align one Czech recording from command line. MFA finally unleashed an industrial-scale preparations, generated some 1500 temporary files and crashed. While we believe that a lot of good work of many people went into MFA, the result seems to be out of the reach of a mere student of Czech phonetics - which explains why we did not hear about a single one using it.
+
+There are pretrained models 'mfa' and 'cv'. We examined related files and concluded that any serious use in phonetics should probably start by training yet another model for Czech.
 
 # Character based aligners
 Using graphemes instead of phones (or phonemes) has and obvious advantage: G2P (grapheme to phoneme) conversion is not needed. And obvious disadvantage: You do not get phone alignment, just a word or sub-word one. For the basic orientation in a recording this may be enough. For a phonetic research it is not. While the traditional speech recognition tools like HTK and Kaldi worked with phones and thereby provided the phone alignment as a side effect, the modern tools like wav2vec or Whisper omit the phone level altogether.
