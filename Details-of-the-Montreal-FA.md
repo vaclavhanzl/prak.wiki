@@ -26,11 +26,11 @@ These are trained on CommonVoice, like Prak is. The phone set (and pronunciation
 
 ### The 'mfa' models
 These look much more serious than the 'cv' ones. The 'mfa' acoustic model training uses more data, including data available for a (rather big) fee. Phone set is more carefully designed but there are still slight issues:
-* phone for voiced variants of "c" is missing
+* phone for voiced variant of "c" is missing
 * does not distinguish voiced and voiceless "ř"
 * does not consider voiced allophone [ɣ]
 * does not detect glottal stop [ʔ]
-* phoneset ɪ i
+* phoneset lists [i] but it is never used in the dictionary (it uses [ɪ])
 
 
 
