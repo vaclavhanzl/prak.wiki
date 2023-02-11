@@ -1,0 +1,15 @@
+While we did not find MFA suitable for a casual use by students, we agree that this project is certainly worth attention. Here is what we learned about it.
+
+[Montreal Forced Aligner](https://montreal-forced-aligner.readthedocs.io/en/latest/index.html) (MFA)
+is based on Kaldi. If you already [installed Prak](/vaclavhanzl/prak/wiki/Prak-installation-details), you can get MFA this way:
+```
+mamba create -n montreal
+mamba activate montreal
+mamba install montreal-forced-aligner
+```
+It will automatically install Kaldi as a dependency (you do not have to compile Kaldi yourself). You will also need to download models from the [repository](https://github.com/MontrealCorpusTools/mfa-models), e.g.:
+```
+mfa model download dictionary czech_mfa
+mfa model download g2p czech_mfa
+mfa models download acoustic czech_mfa
+```
