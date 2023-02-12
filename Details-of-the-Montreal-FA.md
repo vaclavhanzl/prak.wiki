@@ -1,7 +1,8 @@
+[Montreal Forced Aligner](https://montreal-forced-aligner.readthedocs.io/en/latest/index.html) (MFA)
+is on of the [other aligners](/vaclavhanzl/prak/wiki/Other-Aligners) we examined.
 While we did not find MFA suitable for a casual use by Czech students, we agree that this project is certainly worth attention. Here is what we learned about it.
 
-[Montreal Forced Aligner](https://montreal-forced-aligner.readthedocs.io/en/latest/index.html) (MFA)
-is based on Kaldi. If you already [installed Prak](/vaclavhanzl/prak/wiki/Prak-installation-details), you can get MFA this way:
+MFA is based on Kaldi. If you already [installed Prak](/vaclavhanzl/prak/wiki/Prak-installation-details), you can get MFA this way:
 ```
 mamba create -n montreal
 mamba activate montreal
