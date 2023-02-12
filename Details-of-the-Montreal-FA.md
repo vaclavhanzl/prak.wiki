@@ -14,7 +14,7 @@ mfa model download g2p czech_mfa
 mfa models download acoustic czech_mfa
 ```
 
-However following more instructions just leads to crashes and complaints about incompatibility between models and MFA version. For sure one could make it work finally but we gave up. We instead examined the downloaded models themselves and concluded that phone set design would also need more attention to make MFA useful in Czech phonetics.
+However following more instructions just leads to crashes and complaints about incompatibility between models and MFA version. For sure one could make it work finally but we gave up. We instead examined the downloaded models themselves and concluded that phone set design would also need more attention to make MFA useful in Czech phonetics. Any serious use in phonetics should probably start by training yet another model for Czech.
 
 ### The 'cv' models
 These are trained on CommonVoice, like Prak is. The phone set (and pronunciation dictionary) however has numerous issues:
