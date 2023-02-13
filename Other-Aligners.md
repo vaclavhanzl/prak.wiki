@@ -10,7 +10,7 @@ This is a HTK-based aligner which was in common use for Czech before Prak.
 [Montreal Forced Aligner](https://montreal-forced-aligner.readthedocs.io/en/latest/index.html) (MFA)
 is a huge project based on Kaldi. We tried to follow instructions and install MFA and download pre-trained models and align one Czech recording from the command line. MFA finally unleashed an industrial-scale preparations, generated some 1500 temporary files and crashed. While we believe that a lot of good work of many people went into MFA, the result seems to be out of the reach of a mere student of Czech phonetics - which explains why we did not hear about a single one using it. [See details](/vaclavhanzl/prak/wiki/Details-of-the-Montreal-FA) if interested.
 
-## Alphabetical list of various other aligners
+### Alphabetical list of various other aligners
 * [EasyAlign](http://latlcui.unige.ch/phonetique/easyalign/easyalign_unpublished.pdf) by Jean-Philippe Goldman, HTK-based
 * [MAUS](https://www.bas.uni-muenchen.de/Bas/BasMAUS.html), The Munich Automatic Segmentation System
 * [Praatalign](https://github.com/dopefishh/praatalign) by dopefishh & emmakristina
