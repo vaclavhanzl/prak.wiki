@@ -1,0 +1,2 @@
+* Of course each of [Other Aligners](/vaclavhanzl/prak/wiki/Other-Aligners) uses some pronunciation generator so look at them
+* David Lukeš's [cs.py in corpy](https://github.com/dlukes/corpy/blob/master/src/corpy/phonetics/cs.py), see also [doc](https://corpy.readthedocs.io/en/stable/guides/phonetics_cs.html)
