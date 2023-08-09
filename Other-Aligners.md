@@ -12,7 +12,7 @@ is a huge project based on Kaldi. We tried to follow instructions and install MF
 
 ### Alphabetical list of various other aligners
 * [EasyAlign](http://latlcui.unige.ch/phonetique/easyalign/easyalign_unpublished.pdf) by Jean-Philippe Goldman, HTK-based
-* [MAUS](https://www.bas.uni-muenchen.de/Bas/BasMAUS.html), The Munich Automatic Segmentation System
+* [MAUS](https://www.bas.uni-muenchen.de/Bas/BasMAUS.html), The Munich Automatic Segmentation System (I do not see Czech in the list of languages on their web service. German users seem to like it.)
 * [Praatalign](https://github.com/dopefishh/praatalign) by dopefishh & emmakristina
 
 
