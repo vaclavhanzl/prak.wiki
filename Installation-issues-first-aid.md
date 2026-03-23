@@ -33,6 +33,10 @@
 
 **I did absolutely everything right, checked every possible mistake, but it still doesn't work.**
 
+> → Do not send the authors screenshots of Praat errors or such, that is usually useless. Unless there is actually an issue with your Praat installation and in that case, that has nothing to do with Prak itself.
+
+> → Take a look in the prak folder. Find the folder called tmp, open it and look into the invocation.log file to see if there are any clues what went wrong.
+
 > → Try asking AI for help, take a coffee break to see if inspiration strikes or fuss around with the installation (and track what you are doing!)
 
 > → If you come up with the solution to your problem, share it with others in the [discussions forum](https://github.com/vaclavhanzl/prak/discussions) to help everyone who might be having the same issue!
